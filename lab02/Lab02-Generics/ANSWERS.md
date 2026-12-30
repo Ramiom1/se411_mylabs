@@ -11,10 +11,10 @@
 The compiler says: That the method compareTo is undefined
 It is right because T can be any type, and it can't be always compared
 
-**Part 4.** Why does Java refuse to pass a `List<Integer>` to `sum(List<Number>)`?
+**Part 4.** Why does Java refuse to pass a `List<Integer>` to `sum(List<Number>)`? 
+- My prediction: Yes, because every Integer is a Number, so the list will be treated as numbers.
 
-- My prediction:
-- After the experiment:
+- After the experiment: Java refused. If it allowed the call, sum could add a Double like 3.14 to the list, but my list should only have Integers, so the list would be wrong.
 
 ## At home
 

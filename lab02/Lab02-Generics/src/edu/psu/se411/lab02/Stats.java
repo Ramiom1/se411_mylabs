@@ -17,9 +17,10 @@ public class Stats {
         }
         return largest;
     }
-    // Part 4: this method compiles, but it is less useful than it looks.
-    public static double sum(List<Number> numbers) {
-        double total = 0;
+    // Works for a list of any kind of Number.    
+    public static double sum(List<? extends Number> numbers) {      
+    	double total = 0;
+    	
         for (Number n : numbers) {
             total += n.doubleValue();
         }
